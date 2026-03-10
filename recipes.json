@@ -1,0 +1,142 @@
+{
+  "pancakes": {
+    "name": "Fluffy Pancakes",
+    "image": "images/pancakes.jpg",
+    "description": "Soft and fluffy pancakes for breakfast.",
+    "ingredients": ["1 cup flour", "1 egg", "1 cup milk", "2 tbsp sugar", "1 tsp baking powder"],
+    "steps": ["Mix dry ingredients together.", "Whisk in milk and egg.", "Heat a pan and pour batter.", "Cook until bubbles form, flip, and cook other side."]
+  },
+  "omelette": {
+    "name": "Simple Omelette",
+    "image": "images/omelette.jpg",
+    "description": "Quick and easy omelette with optional toppings.",
+    "ingredients": ["2 eggs", "Salt & pepper", "1 tbsp butter", "Optional: cheese or veggies"],
+    "steps": ["Beat eggs with salt and pepper.", "Heat butter in pan.", "Pour eggs and cook gently.", "Add cheese/veggies, fold, and serve."]
+  },
+  "spaghetti": {
+    "name": "Classic Spaghetti",
+    "image": "images/pasta.jpg",
+    "description": "A simple and delicious spaghetti recipe.",
+    "ingredients": ["200g spaghetti", "1 cup tomato sauce", "2 cloves garlic", "Olive oil", "Salt and pepper"],
+    "steps": ["Boil spaghetti until al dente.", "Sauté garlic in olive oil.", "Add tomato sauce and simmer.", "Mix spaghetti with sauce and serve."]
+  },
+  "grilled_cheese": {
+    "name": "Grilled Cheese Sandwich",
+    "image": "images/grilled_cheese.jpg",
+    "description": "Golden, crispy grilled cheese with melted center.",
+    "ingredients": ["2 slices bread", "2 slices cheese", "Butter"],
+    "steps": ["Butter the bread.", "Place cheese between slices.", "Grill until golden brown on both sides."]
+  },
+  "chicken_curry": {
+    "name": "Chicken Curry",
+    "image": "images/chicken_curry.jpg",
+    "description": "Spicy and flavorful chicken curry.",
+    "ingredients": ["500g chicken", "2 onions", "2 tomatoes", "Spices", "Oil"],
+    "steps": ["Sauté onions until golden.", "Add tomatoes and spices.", "Add chicken and cook until done.", "Simmer until sauce thickens."]
+  },
+  "caesar_salad": {
+    "name": "Caesar Salad",
+    "image": "images/caesar_salad.jpg",
+    "description": "Fresh salad with creamy Caesar dressing.",
+    "ingredients": ["Lettuce", "Croutons", "Parmesan cheese", "Caesar dressing"],
+    "steps": ["Chop lettuce.", "Add croutons and cheese.", "Toss with dressing."]
+  },
+  "banana_bread": {
+    "name": "Banana Bread",
+    "image": "images/banana_bread.jpg",
+    "description": "Moist and sweet banana bread.",
+    "ingredients": ["3 ripe bananas", "2 cups flour", "1 cup sugar", "2 eggs", "1 tsp baking soda"],
+    "steps": ["Mash bananas.", "Mix in sugar, eggs, and flour.", "Add baking soda.", "Bake at 180°C for 50 mins."]
+  },
+  "veggie_stirfry": {
+    "name": "Veggie Stir Fry",
+    "image": "images/veggie_stirfry.jpg",
+    "description": "Quick and healthy vegetable stir fry.",
+    "ingredients": ["Mixed vegetables", "Soy sauce", "Garlic", "Oil"],
+    "steps": ["Heat oil in pan.", "Add garlic and veggies.", "Stir fry for 5-7 mins.", "Add soy sauce and serve."]
+  },
+  "chocolate_cake": {
+    "name": "Chocolate Cake",
+    "image": "images/chocolate_cake.jpg",
+    "description": "Rich and moist chocolate cake.",
+    "ingredients": ["1.5 cups flour", "1 cup sugar", "1 cup cocoa powder", "2 eggs", "1 cup milk"],
+    "steps": ["Mix dry ingredients.", "Add eggs and milk.", "Pour into pan.", "Bake at 180°C for 35 mins."]
+  },
+  "french_toast": {
+    "name": "French Toast",
+    "image": "images/french_toast.jpg",
+    "description": "Sweet breakfast with cinnamon flavor.",
+    "ingredients": ["2 slices bread", "1 egg", "1/2 cup milk", "Cinnamon", "Butter"],
+    "steps": ["Mix egg, milk, and cinnamon.", "Dip bread in mixture.", "Cook on pan until golden brown."]
+  },
+  "pizza_margherita": {
+    "name": "Pizza Margherita",
+    "image": "images/pizza_margherita.jpg",
+    "description": "Classic pizza with tomato, basil, and cheese.",
+    "ingredients": ["Pizza dough", "Tomato sauce", "Mozzarella", "Basil leaves"],
+    "steps": ["Spread sauce on dough.", "Add cheese and basil.", "Bake at 220°C for 15 mins."]
+  },
+  "beef_tacos": {
+    "name": "Beef Tacos",
+    "image": "images/beef_tacos.jpg",
+    "description": "Spicy beef tacos with fresh toppings.",
+    "ingredients": ["Taco shells", "Ground beef", "Lettuce", "Cheese", "Salsa"],
+    "steps": ["Cook beef with spices.", "Fill shells with beef and toppings.", "Serve immediately."]
+  },
+  "masala_dosa": {
+    "name": "Masala Dosa",
+    "image": "images/masala_dosa.jpg",
+    "description": "Crispy dosa stuffed with spiced potato filling.",
+    "ingredients": ["Dosa batter", "Boiled potatoes", "Onions", "Spices", "Oil"],
+    "steps": ["Prepare potato filling.", "Pour batter on pan.", "Cook dosa until crisp.", "Fill with potato mixture."]
+  },
+  "paneer_butter_masala": {
+    "name": "Paneer Butter Masala",
+    "image": "images/paneer_butter_masala.jpg",
+    "description": "Creamy and rich paneer curry.",
+    "ingredients": ["Paneer cubes", "Tomato puree", "Cream", "Spices", "Butter"],
+    "steps": ["Sauté tomato puree and spices.", "Add paneer cubes.", "Add cream and simmer."]
+  },
+  "fruit_smoothie": {
+    "name": "Fruit Smoothie",
+    "image": "images/fruit_smoothie.jpg",
+    "description": "Refreshing and healthy fruit smoothie.",
+    "ingredients": ["Mixed fruits", "Yogurt", "Honey", "Ice cubes"],
+    "steps": ["Blend all ingredients until smooth.", "Serve chilled."]
+  },
+  "garlic_bread": {
+    "name": "Garlic Bread",
+    "image": "images/garlic_bread.jpg",
+    "description": "Crunchy bread with garlic butter spread.",
+    "ingredients": ["Baguette", "Garlic", "Butter", "Parsley"],
+    "steps": ["Mix garlic and butter.", "Spread on bread.", "Bake at 180°C until golden."]
+  },
+  "chicken_biryani": {
+    "name": "Chicken Biryani",
+    "image": "images/chicken_biryani.jpg",
+    "description": "Fragrant and flavorful chicken biryani.",
+    "ingredients": ["Basmati rice", "Chicken", "Spices", "Onions", "Yogurt"],
+    "steps": ["Marinate chicken with spices.", "Cook rice separately.", "Layer chicken and rice.", "Cook on low heat."]
+  },
+  "vegan_burger": {
+    "name": "Vegan Burger",
+    "image": "images/vegan_burger.jpg",
+    "description": "Healthy plant-based burger.",
+    "ingredients": ["Burger buns", "Veggie patty", "Lettuce", "Tomato", "Vegan sauce"],
+    "steps": ["Cook veggie patty.", "Assemble burger with veggies and sauce.", "Serve warm."]
+  },
+  "mango_lassi": {
+    "name": "Mango Lassi",
+    "image": "images/mango_lassi.jpg",
+    "description": "Sweet and creamy mango yogurt drink.",
+    "ingredients": ["Mango pulp", "Yogurt", "Sugar", "Cardamom"],
+    "steps": ["Blend all ingredients until smooth.", "Serve chilled."]
+  },
+  "chocolate_chip_cookies": {
+    "name": "Chocolate Chip Cookies",
+    "image": "images/chocolate_chip_cookies.jpg",
+    "description": "Crispy edges and chewy center cookies.",
+    "ingredients": ["2 cups flour", "1 cup sugar", "1 cup butter", "2 eggs", "Chocolate chips"],
+    "steps": ["Mix dry ingredients.", "Add butter and eggs.", "Fold in chocolate chips.", "Bake at 180°C for 12 mins."]
+  }
+}
